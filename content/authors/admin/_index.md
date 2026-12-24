@@ -26,18 +26,12 @@ social:
   - icon: envelope
     icon_pack: fas
     link: mailto:nbren12@gmail.com
-  - icon: twitter
-    icon_pack: fab
-    link: https://twitter.com/noahbrenowitz
   - icon: google-scholar
     icon_pack: ai
     link: https://scholar.google.com/citations?user=oWTLDhwAAAAJ&hl
   - icon: github
     icon_pack: fab
     link: https://github.com/nbren12
-  - icon: cv
-    icon_pack: ai
-    link: files/cv.pdf
 date: 2016-04-20T00:00:00
 weight: 1
 ---
